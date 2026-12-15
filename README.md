@@ -53,4 +53,15 @@ Your notebook + a short write-up (half a page) answering:
 
 ---
 
-*Resources for Weeks 2–6 will be added before each week begins.*
+## Weekly materials
+
+| Week | Folder | Contents |
+|---|---|---|
+| 1 | Week 1 section above | Reading, dataset, assignment |
+| 2 | [`week2/`](week2/README.md) | Reading, assignment, starter code (`starter.py`) |
+| 3 | [`week3/`](week3/README.md) | Reading, assignment, starter code (`starter.py`) |
+
+Weeks 4–6 will be added before each week begins.
+
+## Submissions
+See [`submissions/README.md`](submissions/README.md) for the folder structure and how to open a pull request.
