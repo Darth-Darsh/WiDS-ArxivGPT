@@ -36,7 +36,7 @@ Understand what an embedding is, why similar meanings end up close together, and
 ### Dataset
 arXiv metadata (titles + abstracts) on Kaggle: https://www.kaggle.com/datasets/Cornell-University/arxiv
 
-**Ready-made 20k subset (use this one):** https://drive.google.com/file/d/YOUR_FILE_ID/view?usp=sharing
+**Ready-made 20k subset (use this one):** https://drive.google.com/file/d/https://drive.google.com/file/d/1CQ8O755USMaFfMq4i1X9OOCUsjhqW5U7/view?usp=drive_link/view?usp=sharing
 
 ### Assignment
 In a Colab notebook:
